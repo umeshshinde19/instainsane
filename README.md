@@ -13,7 +13,7 @@ Usage of InstaInsane for attacking targets without prior mutual consent is illeg
 - Multi-thread (100 attempts at once)
 - Save/Resume sessions
 - Anonymous attack through TOR
-- Check valid usernames
+- Check valid usernames Jassralh31
 - Default password list (best +39k 8 letters)
 - Check and Install all dependencies
 
