@@ -14,7 +14,7 @@ Usage of InstaInsane for attacking targets without prior mutual consent is illeg
 - Save/Resume sessions
 - Anonymous attack through TOR
 - Check valid usernames Jassralh31
-- Default password list (best +39k 8 letters)
+- Default password list (Password)
 - Check and Install all dependencies
 
 ### Usage:
